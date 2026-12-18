@@ -1,0 +1,3 @@
+Chandangouda ,4MK25IS007,ISE,3,8.5,chandangoudapatil7@gmail.com,9113805021
+Virat kohli,4BR16OD018,ODI,6,9.5,viratkohli18@gmail.com,9113805018
+Test Student,TEST001,ISE,7,8.7,teatstudent82@gmail.com,3241679876
